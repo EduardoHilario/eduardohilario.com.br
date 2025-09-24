@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Residencial Veredas do Sol - Conquiste seu Apê!</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://placehold.co/1200x800/667eea/ffffff?text=Imagem+do+Prédio');
+            background-size: cover;
+            background-position: center;
+        }
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Cabeçalho -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold text-indigo-600">Residencial Veredas do Sol</h1>
+            <button onclick="openModal()" class="hidden md:block bg-green-500 text-white font-bold py-2 px-6 rounded-lg hover:bg-green-600 transition duration-300">Quero meu apê!</button>
+        </div>
+    </header>
+
+    <!-- Seção Hero -->
+    <section class="hero-bg text-white">
+        <div class="container mx-auto px-6 py-24 md:py-32 text-center">
+            <h2 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4">O sonho da casa própria está mais perto do que você imagina.</h2>
+            <p class="text-lg md:text-xl mb-8 max-w-3xl mx-auto">Apartamentos modernos em Caldas Novas com as melhores condições do programa Minha Casa, Minha Vida. Saia do aluguel!</p>
+            <button onclick="openModal()" class="bg-green-500 text-white font-bold py-4 px-10 rounded-lg text-lg hover:bg-green-600 transition duration-300 transform hover:scale-105">CADASTRE-SE E RECEBA OFERTAS</button>
+        </div>
+    </section>
+
+    <!-- Seção de Diferenciais -->
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-800">Um lugar para chamar de seu</h3>
+                <p class="text-gray-600 mt-2">Tudo que sua família precisa para viver com conforto e segurança.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-gray-100 p-8 rounded-xl text-center shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-500 text-white mx-auto mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">2 Quartos</h4>
+                    <p class="text-gray-600">Espaço ideal para sua família, com plantas inteligentes e bem distribuídas.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-gray-100 p-8 rounded-xl text-center shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-500 text-white mx-auto mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Lazer Completo</h4>
+                    <p class="text-gray-600">Piscina, playground e salão de festas para seus momentos de diversão.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-gray-100 p-8 rounded-xl text-center shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-500 text-white mx-auto mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Segurança 24h</h4>
+                    <p class="text-gray-600">Condomínio fechado com portaria para sua tranquilidade e segurança.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="bg-gray-100 p-8 rounded-xl text-center shadow-lg hover:shadow-2xl transition-shadow duration-300">
+                    <div class="flex items-center justify-center h-16 w-16 rounded-full bg-indigo-500 text-white mx-auto mb-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" /></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-2">Localização</h4>
+                    <p class="text-gray-600">Próximo a escolas, supermercados e com fácil acesso ao centro da cidade.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção CTA Final -->
+    <section class="bg-indigo-700 text-white">
+        <div class="container mx-auto px-6 py-16 text-center">
+            <h3 class="text-3xl font-bold mb-4">Não perca esta oportunidade única!</h3>
+            <p class="mb-8 max-w-2xl mx-auto">Faça seu cadastro agora e garanta condições especiais de lançamento. Nossos consultores entrarão em contato.</p>
+            <button onclick="openModal()" class="bg-white text-indigo-700 font-bold py-4 px-10 rounded-lg text-lg hover:bg-gray-200 transition duration-300 transform hover:scale-105">QUERO SABER MAIS</button>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-gray-800 text-gray-400 py-8">
+        <div class="container mx-auto px-6 text-center">
+            <p>Residencial Veredas do Sol - Todos os direitos reservados &copy; 2024</p>
+            <p class="text-sm mt-2">Imagens meramente ilustrativas. O empreendimento será entregue conforme memorial descritivo.</p>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a href="https://api.whatsapp.com/send?phone=5564000000000&text=Ol%C3%A1!%20Tenho%20interesse%20no%20Residencial%20Veredas%20do%20Sol." target="_blank" class="whatsapp-float">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-whatsapp" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+        </svg>
+    </a>
+
+    <!-- Modal de Cadastro -->
+    <div id="registerModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-gray-200 rounded-lg shadow-2xl p-0 max-w-md w-full relative transform transition-all overflow-hidden" id="modal-content">
+            <!-- Botão de Fechar -->
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-gray-300 hover:text-white z-10">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" /></svg>
+            </button>
+            
+            <div id="form-view">
+                 <!-- Cabeçalho tipo WhatsApp -->
+                <div class="bg-[#075E54] p-5 text-white">
+                     <h3 class="text-xl font-bold text-left">Garanta sua unidade!</h3>
+                     <p class="text-left text-sm opacity-90">Preencha para receber o contato.</p>
+                </div>
+                
+                <form id="contactForm" class="p-8">
+                    <div class="mb-4">
+                        <label for="name" class="block text-gray-700 font-medium mb-2">Nome Completo</label>
+                        <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="email" class="block text-gray-700 font-medium mb-2">Melhor E-mail</label>
+                        <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" required>
+                    </div>
+                    <div class="mb-6">
+                        <label for="phone" class="block text-gray-700 font-medium mb-2">Telefone / WhatsApp</label>
+                        <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-indigo-500" required>
+                    </div>
+                    <button type="submit" class="w-full bg-[#25d366] text-white font-bold py-3 px-6 rounded-lg hover:bg-[#128C7E] transition duration-300 text-lg">ENVIAR CADASTRO</button>
+                </form>
+            </div>
+
+            <!-- Mensagem de Sucesso -->
+            <div id="success-message" class="hidden text-center p-8">
+                 <div class="flex items-center justify-center h-16 w-16 rounded-full bg-green-100 text-green-600 mx-auto mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">Cadastro enviado!</h3>
+                <p class="text-gray-600">Obrigado! Em breve um de nossos consultores entrará em contato com você.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('registerModal');
+        const modalContent = document.getElementById('modal-content');
+        const contactForm = document.getElementById('contactForm');
+        const formView = document.getElementById('form-view');
+        const successMessage = document.getElementById('success-message');
+
+        function openModal() {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            // Animação de entrada
+            setTimeout(() => {
+                modalContent.classList.add('scale-100', 'opacity-100');
+                modalContent.classList.remove('scale-95', 'opacity-0');
+            }, 10);
+        }
+
+        function closeModal() {
+            // Animação de saída
+            modalContent.classList.add('scale-95', 'opacity-0');
+            modalContent.classList.remove('scale-100', 'opacity-100');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                 // Reseta o formulário para a próxima vez que abrir
+                formView.classList.remove('hidden');
+                successMessage.classList.add('hidden');
+            }, 300);
+        }
+
+        // Fechar modal ao clicar fora do conteúdo
+        modal.addEventListener('click', function(event) {
+            if (event.target === modal) {
+                closeModal();
+            }
+        });
+
+        // Lidar com o envio do formulário
+        contactForm.addEventListener('submit', function(event) {
+            event.preventDefault(); // Impede o envio real do formulário
+            
+            const submitButton = event.target.querySelector('button[type="submit"]');
+            const originalButtonText = submitButton.innerHTML;
+            submitButton.disabled = true;
+            submitButton.innerHTML = 'Enviando...';
+
+            const formData = {
+                name: document.getElementById('name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+            };
+
+            // IMPORTANTE: Substitua pela URL do seu webhook
+            const webhookURL = 'https://etl.commartec.com.br/webhook-test/eduardo';
+
+            fetch(webhookURL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(formData)
+            })
+            .then(response => {
+                if (!response.ok) {
+                    // Se a resposta do webhook não for bem-sucedida, lança um erro
+                    throw new Error('A resposta da rede não foi OK');
+                }
+                console.log('Webhook enviado com sucesso!');
+                // Mostra a mensagem de sucesso
+                formView.classList.add('hidden');
+                successMessage.classList.remove('hidden');
+                // Fecha o modal após alguns segundos
+                setTimeout(closeModal, 4000);
+            })
+            .catch(error => {
+                console.error('Houve um problema com a operação de fetch:', error);
+                // Informa o usuário do erro de uma forma não-intrusiva (sem alert)
+                submitButton.innerHTML = 'Erro! Tente novamente.';
+                // Retorna o botão ao estado original após um tempo
+                setTimeout(() => {
+                    submitButton.disabled = false;
+                    submitButton.innerHTML = originalButtonText;
+                }, 3000);
+            });
+        });
+        
+        // Adiciona uma máscara simples para o telefone (opcional)
+        const phoneInput = document.getElementById('phone');
+        phoneInput.addEventListener('input', (e) => {
+            let value = e.target.value.replace(/\D/g, '');
+            value = value.replace(/^(\d{2})(\d)/g, '($1) $2');
+            value = value.replace(/(\d)(\d{4})$/, '$1-$2');
+            e.target.value = value;
+        });
+
+    </script>
+
+</body>
+</html>
+

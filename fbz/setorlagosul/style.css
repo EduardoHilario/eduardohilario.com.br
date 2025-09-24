@@ -1,0 +1,257 @@
+/* --- Reset Básico e Configurações Globais --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+/* --- Estilos da Seção Hero --- */
+.hero {
+    position: relative;
+    height: 100vh; /* Ocupa 100% da altura da tela */
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    color: #fff;
+    /* IMPORTANTE: Substitua 'background-hero.jpg' pelo nome da sua imagem */
+    background: url('background-hero.jpg') no-repeat center center/cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6); /* Camada escura */
+    z-index: 1;
+}
+
+.hero-container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px; /* Largura máxima do conteúdo */
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Duas colunas de tamanho igual */
+    align-items: center;
+    gap: 3rem; /* Espaçamento entre as colunas */
+}
+
+/* --- Coluna da Esquerda (Vídeo e Texto) --- */
+.hero-left {
+    display: flex;
+    flex-direction: column;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%; /* Proporção 16:9 para o vídeo ser responsivo */
+    margin-bottom: 1.5rem;
+    border-radius: 8px;
+    overflow: hidden; /* Garante que o iframe não ultrapasse a borda arredondada */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-text h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.hero-text p {
+    font-size: 1.1rem;
+    font-weight: 400;
+}
+
+/* --- Coluna da Direita (Formulário) --- */
+.form-card {
+    background-color: #ffffff;
+    color: #333;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.form-card h2 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.form-card p {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #666;
+}
+
+.form-group {
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 1rem;
+    background-color: #28a745; /* Cor verde chamativa */
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #218838; /* Tom mais escuro ao passar o mouse */
+}
+
+/* --- Estilos do Popup --- */
+.popup-wrapper {
+    position: fixed; /* Fica fixo na tela */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7); /* Fundo escuro semi-transparente */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000; /* Garante que fique na frente de tudo */
+    opacity: 0; /* Começa invisível */
+    visibility: hidden; /* Começa inacessível */
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* Classe para mostrar o popup */
+.popup-wrapper:not(.hidden) {
+    opacity: 1;
+    visibility: visible;
+}
+
+.popup-card {
+    background-color: #fff;
+    color: #333;
+    padding: 2.5rem;
+    border-radius: 8px;
+    width: 90%;
+    max-width: 500px;
+    text-align: center;
+    position: relative;
+    transform: scale(0.95); /* Efeito de zoom ao aparecer */
+    transition: transform 0.3s ease;
+}
+
+.popup-wrapper:not(.hidden) .popup-card {
+    transform: scale(1);
+}
+
+.popup-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 2rem;
+    color: #aaa;
+    cursor: pointer;
+}
+
+.popup-card h2 {
+    font-size: 2rem;
+    color: #28a745; /* Verde para combinar com o tema */
+    margin-bottom: 1rem;
+}
+
+.popup-card p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+.popup-card .popup-cta {
+    font-weight: 600;
+    margin-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #25D366;
+    color: #fff;
+    padding: 1rem 2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: transform 0.2s ease;
+}
+
+.whatsapp-btn:hover {
+    transform: scale(1.05);
+}
+
+.whatsapp-btn img {
+    margin-right: 10px;
+}
+
+/* Classe para esconder o popup */
+.hidden {
+    display: none;
+}
+
+/* --- Responsividade para Dispositivos Móveis --- */
+@media (max-width: 992px) {
+    .hero-container {
+        grid-template-columns: 1fr; /* Coluna única em telas menores */
+        text-align: center;
+    }
+
+    .hero-right {
+        margin-top: 2rem;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: auto; /* Altura automática para caber o conteúdo */
+        padding: 4rem 1rem;
+    }
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eduardo Hilario - Corretor de Imóveis</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="topo">
+        <div class="container">
+            <div class="logo">
+                <img src="/img/logo-site.png" alt="Logo do Corretor">
+            </div>
+            <nav class="redes-sociais">
+                <a href="https://www.facebook.com/eduardohilariocorretor/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/eduardohilarioc/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.youtube.com/@eduardohilariocorretor" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="container hero-container">
+            <div class="hero-texto">
+                <a href="https://wa.me/5564981213050" target="_blank" class="btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i> Fale Comigo Agora
+                </a>
+            </div>
+            <div class="hero-video">
+                <iframe 
+                    src="https://www.youtube.com/embed/V8FG4DKNr6g?si=8XI-kzRP5Xus43rn" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </div>
+    </main>
+
+
+    <section class="empreendimentos">
+        <div class="container">
+            <h2>Oportunidades Disponíveis</h2>
+            <div id="filtros" class="filtros">
+                <button class="filtro-btn active" data-filter="todos">Todos</button>
+                <button class="filtro-btn" data-filter="lotes">Lotes</button>
+            </div>
+
+            <div class="grid-cards">
+                <div class="card" data-category="lotes">
+                    <div class="card-tag">Loteamento Fechado</div>
+                    <img src="/img/card-flores.png" alt="loteamento fechado">
+                    <div class="card-body">
+                        <a href="#" class="btn-card">Cidade das Flores</a>
+                    </div>
+                </div>
+                <div class="card" data-category="lotes">
+                    <div class="card-tag">Loteamento no Lago</div>
+                    <img src="/img/card-lagosul.png" alt="Loteamento no lago">
+                    <div class="card-body">
+                        <a href="/fbz/setorlagosul/index.html" class="btn-card">Lago Sul</a>
+                    </div>
+                </div>
+                <div class="card" data-category="lotes">
+                    <div class="card-tag">Loteamento</div>
+                    <img src="/img/card-universitario.png" alt="Lote Residencial">
+                    <div class="card-body">
+                        <a href="#" class="btn-card">Cidade Universitária</a>
+                    </div>
+                </div>
+                <div class="card" data-category="lotes">
+                    <div class="card-tag">Loteamento</div>
+                    <img src="/img/card-verde.png" alt="Loteamento">
+                    <div class="card-body">
+                        <a href="#" class="btn-card">Cidade Verde</a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section class="video-destaque">
+        <div class="container">
+            <h2>Por que investir em Caldas Novas?</h2>
+            <div class="video-wrapper">
+                 <iframe 
+                    src="https://www.youtube.com/embed/KO0uNL6RCxA?si=EBkn0kWBd1lZgAUP" 
+                    title="YouTube video player" 
+                    frameborder="0" 
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <p><strong>Caldas Novas está crescendo. Seu patrimônio também deveria.</strong> 
+                 Invista agora na cidade das águas quentes e garanta renda com aluguel e valorização recorde.
+                  Fale conosco e aproveite o melhor momento!</p>
+        </div>
+    </section>
+
+    <section class="parceiros">
+        <div class="container">
+            <h2>Não Perca esses Parceiros</h2>
+            <div class="carrossel-parceiros">
+                <button id="prevBtn" class="arrow"><i class="fas fa-chevron-left"></i></button>
+                <div class="logos-slider">
+                    <div class="logos-track">
+                        <img src="/img/parceiros/logo-ofertaingressos.png" alt="Oferta Ingressos">
+                        <img src="/img/parceiros/logo-cidadeinteligente.png" alt="Logo Parceiro 2">
+                        <img src="/img/parceiros/logo-fbz.png" alt="Logo Parceiro 3">
+                        <img src="/img/parceiros/logo-flamboyant.png" alt="Logo Parceiro 4">
+                        <img src="/img/parceiros/logo-flores.png" alt="Logo Parceiro 5">
+                        <img src="/img/parceiros/logo-singapura.png" alt="Logo Parceiro 6">
+                        <img src="/img/parceiros/logo-sul.png" alt="Logo Parceiro 1">
+                        <img src="/img/parceiros/logo-universitaria.png" alt="Logo Parceiro 2">
+                        <img src="/img/parceiros/logo-verde.png" alt="Logo Parceiro 3">
+                    </div>
+                </div>
+                <button id="nextBtn" class="arrow"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="rodape">
+        <div class="container rodape-container">
+            <div class="rodape-coluna">
+                <img src="/img/logo-site.png" alt="Logo do Corretor" class="logo-rodape">
+                 <p>&copy; 2025 Eduardo Hilario. Creci: 37.731 F</p>
+            </div>
+            <div class="rodape-coluna">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#filtros">Casas</a></li>
+                    <li><a href="#filtros">Apartamentos</a></li>
+                    <li><a href="#filtros">Lotes</a></li>
+                </ul>
+            </div>
+            <div class="rodape-coluna">
+                <h4>Redes Sociais</h4>
+                <div class="redes-sociais-rodape">
+                    <a href="https://www.facebook.com/eduardohilariocorretor/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/eduardohilarioc/" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.youtube.com/@eduardohilariocorretor" aria-label="Youtube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+
+    <script src="js/script.js"></script>
+    <a href="https://wa.me/5564981213050" class="whatsapp-flutuante" id="whatsapp-flutuante" target="_blank" aria-label="Fale Conosco pelo WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
